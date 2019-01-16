@@ -27,7 +27,7 @@
 | `about`              | text      |                                 |
 | `credits`            | text      |                                 |
 | `tags`               | string    |                                 |
-| `upcean`             | string    |                                 |
+| `upc_ean`            | string    |                                 |
 | `catalog_number`     | string    |                                 |
 | `published_state_id` | integer   | not null, indexed, foreign key  |
 | `created_at`         | datetime  | not null                        |
