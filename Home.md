@@ -3,5 +3,5 @@ Welcome to the bandramp wiki!
 # bandramp Design Documents
 
 ***
-* MVP List
+* [MVP List](https://github.com/joedspin/bandramp/wiki/MVP-List)
 * Schema
