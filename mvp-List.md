@@ -21,7 +21,7 @@ bandramp, a bandcamp clone, is a music site that provides a platform for artists
 * Logged in pro users can post articles
 * Upload header image
 * Appropriate formatting and embedded players
-6. Discover Page (01/31/2019 2 days)
+6. Discover Page (01/31/2019 3 days)
 * Search field to find artists
 * Discover by genre
 * Latest articles and featured articles
