@@ -114,6 +114,8 @@
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
++ `user_id` references `users`
++ `album_id` references `album`
 + index on `:name, unique: true`
 
 ## `follows`
@@ -125,4 +127,6 @@
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
++ `user_id` references `users`
++ `artist_id` references `artists`
 + index on `:user_id, artist_id`
