@@ -117,6 +117,7 @@
 + `user_id` references `users`
 + `album_id` references `album`
 + index on `:name, unique: true`
++ index on `:user_id, album_id`
 
 ## `follows`
 | column name       | data type | details                        |
@@ -130,3 +131,26 @@
 + `user_id` references `users`
 + `artist_id` references `artists`
 + index on `:user_id, artist_id`
+
+## `genres`
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `name`            | integer   | not null, indexed              |          
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
++ index on `:name, unique: true`
+
+## `genre_joins`
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `genre_id`         | integer   | not null, indexed              |  
+| `album_id`       | integer   | not null, indexed              |        
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
++ `genre_id` references `genres`
++ `album_id` references `albums`
++ index on `:genre_id, album_id`
