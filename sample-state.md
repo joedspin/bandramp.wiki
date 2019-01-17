@@ -151,7 +151,9 @@ I look out into the skies surrounding. ",
     }
   },
   ui: {
-    loading: true/false
+    loading: true/false,
+    sorting: // order tracks by track_order,
+    featured: // featured track is loaded in the player by default
   },
   errors: {
     login: ["Incorrect username/password combination"]
