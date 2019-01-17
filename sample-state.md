@@ -31,8 +31,8 @@
         name: "Dark Matter",
         releaseDate: "2016-12-09"
         artistId: 5,
-        description: "Produced and mixed by Greg Dunn 
-Mastered by Mike Kalajian 
+        description: "Produced and mixed by Greg Dunn
+Mastered by Mike Kalajian
 Album artwork by Charlie Wagers 
 Tree River is Trevor Friedman, Phil Cohen, Serge Terentev and Julie Rozansky
 Guest vocals: Brian Warren (Come Home) 
