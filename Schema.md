@@ -54,8 +54,7 @@
 | `id`                 | integer   | not null, primary key           |
 | `name`               | string    | not null                        |
 | `album_id`           | integer   | not null, indexed, foreign key  |
-| `artist_id`          | integer   | not null, indexed, foreign key  |
-| `about      `        | text      |                                 |
+| `duration`           | string    |                                 |
 | `lyrics`             | text      |                                 |
 | `releaseDate`        | datetime  |                                 |
 | `bonus_track`        | boolean   | not null, default: false        |
