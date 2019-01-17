@@ -39,8 +39,8 @@
 | `description`        | text      |                                 |
 | `about`              | text      |                                 |
 | `upc_ean`            | string    |                                 |
-| `img_url`            | string    |                                 |
 | `catalog_number`     | string    |                                 |
+| `img_url`            | string    |                                 |
 | `published_state_id` | integer   | not null, indexed, foreign key  |
 | `created_at`         | datetime  | not null                        |
 | `updated_at`         | datetime  | not null                        |
