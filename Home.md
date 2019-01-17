@@ -5,4 +5,4 @@ Welcome to the bandramp wiki!
 ***
 * [MVP List](https://github.com/joedspin/bandramp/wiki/MVP-List)
 * [Schema](https://github.com/joedspin/bandramp/wiki/Schema)
-* [Sample State]
+* [Sample State](https://github.com/joedspin/bandramp/wiki/sample-state)
