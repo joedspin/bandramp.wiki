@@ -14,6 +14,20 @@
 
 + index on `username, unique: true`
 + index on `session_token, unique: true`
+
+## `artists`
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `name`            | integer   | not null, indexed              |
+| `img_url`         | string    |                                |
+| `fb_url`          | string    |                                | 
+| `twitter_url`     | string    |                                |
+| `vimeo_url`       | string    |                                |            
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
++ index on `:name, unique: true`
   
 ## `albums`
 | column name          | data type | details                         |
@@ -25,6 +39,7 @@
 | `description`        | text      |                                 |
 | `about`              | text      |                                 |
 | `upc_ean`            | string    |                                 |
+| `img_url`            | string    |                                 |
 | `catalog_number`     | string    |                                 |
 | `published_state_id` | integer   | not null, indexed, foreign key  |
 | `created_at`         | datetime  | not null                        |
@@ -33,19 +48,6 @@
 + `artist_id` references `artists`
 + `published_state_id` references `published_states`
 + index on `artist_id`
-  
-## `artists`
-| column name       | data type | details                        |
-|:------------------|:---------:|:-------------------------------|
-| `id`              | integer   | not null, primary key          |
-| `name`            | integer   | not null, indexed              |
-| `fb_url`          | string    |                                | 
-| `twitter_url`     | string    |                                |
-| `vimeo_url`       | string    |                                |            
-| `created_at`      | datetime  | not null                       |
-| `updated_at`      | datetime  | not null                       |
-
-+ index on `:name, unique: true`
 
 ## `tracks`
 | column name          | data type | details                         |
