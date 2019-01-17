@@ -37,7 +37,6 @@
 | `artist_id`          | integer   | not null, indexed, foreign key  |
 | `releaseDate`        | datetime  |                                 |
 | `description`        | text      |                                 |
-| `about`              | text      |                                 |
 | `upc_ean`            | string    |                                 |
 | `catalog_number`     | string    |                                 |
 | `img_url`            | string    |                                 |
