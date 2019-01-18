@@ -6,4 +6,5 @@ Welcome to the bandramp wiki!
 * [MVP List](https://github.com/joedspin/bandramp/wiki/MVP-List)
 * [Schema](https://github.com/joedspin/bandramp/wiki/Schema)
 * [Sample State](https://github.com/joedspin/bandramp/wiki/sample-state)
-* [Front End Routes](https://github.com/joedspin/bandramp/wiki/frontend-routes)
+* [Frontend Routes and Component](https://github.com/joedspin/bandramp/wiki/frontend-routes)
+* [Backend Routes](https://github.com/joedspin/bandramp/wiki/backend-routes)
