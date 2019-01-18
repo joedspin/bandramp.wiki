@@ -25,6 +25,6 @@ bandramp, a bandcamp clone, is a music site that provides a platform for artists
 * Latest releases and featured releases
 ### 7. Production README (02/04/2019, 0.5 days)
 ### 8. BONUS Carousels on home page for albums and articles
-### 9. Follows & Wishlist
+### 9. BONUS Follows & Wishlist
 * Logged in users can follow artists
 * Logged in users can add albums and tracks to their wish list
