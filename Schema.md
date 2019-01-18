@@ -92,14 +92,15 @@
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
-| `genre_id`         | integer   | not null, indexed              |  
-| `album_id`       | integer   | not null, indexed              |        
+| `genre_id`        | integer   | not null, indexed              |  
+| `item_id`         | integer   | not null, indexed              |
+| `item_table`      | string    | not null .                     |         
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
 + `genre_id` references `genres`
-+ `album_id` references `albums`
-+ index on `:genre_id, album_id`
++ `item_id` references `albums` or `artists` or `tracks` as specified by `item_table`
++ index on `:genre_id, item_id`
 
 ***
 
