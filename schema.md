@@ -94,17 +94,3 @@
 + `user_id` references `users`
 + `artist_id` references `artists`
 + index on `:user_id, artist_id`
-
-## `artists`
-| column name       | data type | details                        |
-|:------------------|:---------:|:-------------------------------|
-| `id`              | integer   | not null, primary key          |
-| `name`            | integer   | not null, indexed              |
-| `img_url`         | string    |                                |
-| `fb_url`          | string    |                                | 
-| `twitter_url`     | string    |                                |
-| `vimeo_url`       | string    |                                |            
-| `created_at`      | datetime  | not null                       |
-| `updated_at`      | datetime  | not null                       |
-
-+ index on `:name, unique: true`
