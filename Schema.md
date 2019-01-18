@@ -15,26 +15,12 @@
 + index on `username, unique: true`
 + index on `session_token, unique: true`
 
-## `artists`
-| column name       | data type | details                        |
-|:------------------|:---------:|:-------------------------------|
-| `id`              | integer   | not null, primary key          |
-| `name`            | integer   | not null, indexed              |
-| `img_url`         | string    |                                |
-| `fb_url`          | string    |                                | 
-| `twitter_url`     | string    |                                |
-| `vimeo_url`       | string    |                                |            
-| `created_at`      | datetime  | not null                       |
-| `updated_at`      | datetime  | not null                       |
-
-+ index on `:name, unique: true`
-  
 ## `albums`
 | column name          | data type | details                         |
 |:---------------------|:---------:|:--------------------------------|
 | `id`                 | integer   | not null, primary key           |
 | `name`               | string    | not null                        |
-| `artist_id`          | integer   | not null, indexed, foreign key  |
+| `artist name`        | string    | not null, indexed               |
 | `releaseDate`        | datetime  |                                 |
 | `description`        | text      |                                 |
 | `upc_ean`            | string    |                                 |
@@ -118,3 +104,17 @@
 + `user_id` references `users`
 + `artist_id` references `artists`
 + index on `:user_id, artist_id`
+
+## `artists`
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `name`            | integer   | not null, indexed              |
+| `img_url`         | string    |                                |
+| `fb_url`          | string    |                                | 
+| `twitter_url`     | string    |                                |
+| `vimeo_url`       | string    |                                |            
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
++ index on `:name, unique: true`
