@@ -26,7 +26,7 @@
 | `upc_ean`            | string    |                                 |
 | `catalog_number`     | string    |                                 |
 | `img_url`            | string    |                                 |
-| `published_state_id` | integer   | not null, indexed, foreign key  |
+| `published` .        | boolean   | not null, default false         |
 | `created_at`         | datetime  | not null                        |
 | `updated_at`         | datetime  | not null                        |
 
@@ -53,16 +53,6 @@
 + `license_id` references `licenses`
 + index on `album_id`, `artist_id`, `license_id`
 + enforce only one featured track per album
-
-## `published_states`
-| column name       | data type | details                        |
-|:------------------|:---------:|:-------------------------------|
-| `id`              | integer   | not null, primary key          |
-| `name`            | integer   | not null, indexed              |         
-| `created_at`      | datetime  | not null                       |
-| `updated_at`      | datetime  | not null                       |
-
-+ index on `:name, unique: true`
 
 ## `genres`
 | column name       | data type | details                        |
