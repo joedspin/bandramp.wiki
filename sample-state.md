@@ -31,15 +31,7 @@
         name: "Dark Matter",
         releaseDate: "2016-12-09"
         artistId: 5,
-        description: "Produced and mixed by Greg Dunn
-Mastered by Mike Kalajian
-Album artwork by Charlie Wagers 
-Tree River is Trevor Friedman, Phil Cohen, Serge Terentev and Julie Rozansky
-Guest vocals: Brian Warren (Come Home) 
-Guest vocals: Karsyn DuPree (Dreamstate) 
-Cello: Kate Rears Burgman (Sine Wave, Dreamstate, Deep Blue) 
-Violin: Daniil Davydoff (Sine Wave, Dreamstate, Deep Blue) 
-Additional production: Ivan Basauri (Temple)",
+        description: "Produced and mixed by Greg Dunn...",
         upc_ean: "",
         catalog_number: "",
         img_url: "./assets/img/albums/album_2.jpg",
@@ -51,21 +43,7 @@ Additional production: Ivan Basauri (Temple)",
         name: "Inward",
         releaseDate: "2014-12-30"
         artistId: 5,
-        description: "Produced, mixed and mastered by T.J. Lipple 
-Engineered by Nick Anderson 
-Inner Ear Studios, Arlington, VA 
-
-Album artwork by Abi Kallushi 
-
-Tree River is Trevor Friedman & Phil Cohen 
-
-Drums: Jeff Lamoureaux 
-Cello: Kate Rears Burgman (Mountains, Rose) 
-Violin: Melanie Papasian (Mountains, Rose) 
-Flute: Sami Yenigun (Mountains) 
-Horns: Steve Dale (Just Water) 
-Vibraphone: T.J. Lipple (Lulee, Riverbed) 
-Gang Vocals: Marnie Fairchild, Adam Friedland, Talia Kovacs, Ruby Entler, Joyce Lim, Anette Shirinian (Massive Moon, Not Mine) ",
+        description: "Produced, mixed and mastered by T.J. Lipple...",
         upc_ean: "",
         catalog_number: "",
         img_url: "./assets/img/albums/album_3.jpg",
@@ -80,11 +58,7 @@ Gang Vocals: Marnie Fairchild, Adam Friedland, Talia Kovacs, Ruby Entler, Joyce 
         track_order: 1,
         name: "Echo Park",
         duration: "02:37",
-        lyrics: "Well the sun set down in Echo Park. 
-Just you, me, the trees, and the quiet dark. 
-And the hills that filled with an artist's drive 
-Rolled our echoes through the meadows, 
-The sounds of being alive.",
+        lyrics: "Well the sun set down in Echo Park...",
         releaseDate: "",
         bonusTrack: false,
         featured: true
@@ -95,12 +69,7 @@ The sounds of being alive.",
         track_order: 2,
         name: "Mountains",
         duration: "04:02",
-        lyrics: "In mountains, I find the ancient piece of mind. 
-And the spirits of the pine help me release the energies from my spine. 
-And open gates to an ancient time. 
-In mountains, I see the ancient harmony. 
-And every melody of the spirits swarming through the trees. 
-Oh, they're inside me.",
+        lyrics: "In mountains, I find the ancient piece of mind...",
         releaseDate: "",
         bonusTrack: false,
         featured: false
@@ -111,10 +80,7 @@ Oh, they're inside me.",
         track_order: 3,
         name: "I Am",
         duration: "03:58",
-        lyrics: "I am my hands. 
-I reach out to understand what's around me. 
-I am my eyes. 
-I look out into the skies surrounding. ",
+        lyrics: "I am my hands...",
         releaseDate: "",
         bonusTrack: false,
         featured: false
