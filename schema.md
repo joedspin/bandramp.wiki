@@ -21,18 +21,16 @@
 | `id`                 | integer   | not null, primary key           |
 | `name`               | string    | not null                        |
 | `artist name`        | string    | not null, indexed               |
-| `releaseDate`        | datetime  |                                 |
+| `release_date`       | datetime  | not null                        |
 | `description`        | text      |                                 |
 | `upc_ean`            | string    |                                 |
 | `catalog_number`     | string    |                                 |
 | `img_url`            | string    |                                 |
-| `published` .        | boolean   | not null, default false         |
+| `published`          | boolean   | not null, default false         |
 | `created_at`         | datetime  | not null                        |
 | `updated_at`         | datetime  | not null                        |
 
 + `artist_id` references `artists`
-+ `published_state_id` references `published_states`
-+ index on `artist_id`
 
 ## `tracks`
 | column name          | data type | details                         |
@@ -43,17 +41,13 @@
 | `track_order`        | integer   | not null                        |
 | `duration`           | string    |                                 |
 | `lyrics`             | text      |                                 |
-| `releaseDate`        | datetime  |                                 |
+| `release_date`       | datetime  |                                 |
 | `bonus_track`        | boolean   | not null, default: false        |
-| `featured`           | boolean   | not null, default: false        |
 | `created_at`         | datetime  | not null                        |
 | `updated_at`         | datetime  | not null                        |
 
 + `album_id` references `albums`
-+ `artist_id` references `artists`
-+ `license_id` references `licenses`
 + index on `album_id`, `artist_id`, `license_id`
-+ enforce only one featured track per album
 
 ## `genres`
 | column name       | data type | details                        |
@@ -65,19 +59,19 @@
 
 + index on `:name, unique: true`
 
-## `genre_joins`
+## `genre_assignment`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
 | `genre_id`        | integer   | not null, indexed              |  
-| `item_id`         | integer   | not null, indexed              |
-| `item_table`      | string    | not null .                     |         
+| `assignment_id`   | integer   | not null, indexed              |
+| `assignment_type` | string    | not null                       |         
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
 + `genre_id` references `genres`
-+ `item_id` references `albums` or `artists` or `tracks` as specified by `item_table`
-+ index on `:genre_id, item_id`
++ `assignment_id` references `albums` or `artists` or `tracks` as specified by `assignment_type`
++ index on `:genre_id, assignment_id`
 
 ***
 
