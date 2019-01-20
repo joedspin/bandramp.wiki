@@ -3,52 +3,36 @@
 ```js
 {
   entities: {
-    artists: {
-      1: {
-        id: 1,
-        name: "The Beatles",    
-      },
-      5: {
-        id: 5,
-        name: "Tree River",    
-      }
-    },
     albums: {
       1: {
         id: 1,
         name: "Abbey Road",
-        releaseDate: "1969-09-26"
-        artistId: 1,
+        release_date: "1969-09-26"
+        artist_id: 1,
         description: "Abbey Road is the eleventh studio album by English rock band the Beatles, released on 26 September 1969 by Apple Records. The recording sessions for the album were the last in which all four Beatles participated.",
         upc_ean: "YEX.749",
         catalog_number: "PCS7088",
         img_url: "./assets/img/albums/album_1.jpg",
-        published_state_id: 1,
-        genre_ids: [1]
+        published_state: true,
+        genre_ids: [1],
+        track_ids: [1, 2, 3, 4, 5, 6, 7],
+        featured_track: 1,
+        follow_ids: [6, 76, 444, 342]
       },
       2: {
         id: 2,
         name: "Dark Matter",
-        releaseDate: "2016-12-09"
-        artistId: 5,
+        release_date: "2016-12-09"
+        artist_id: 5,
         description: "Produced and mixed by Greg Dunn...",
         upc_ean: "",
         catalog_number: "",
         img_url: "./assets/img/albums/album_2.jpg",
-        published_state_id: 1,
-        genre_ids: [10, 17, 67, 69]
-      },
-      3: {
-        id: 3,
-        name: "Inward",
-        releaseDate: "2014-12-30"
-        artistId: 5,
-        description: "Produced, mixed and mastered by T.J. Lipple...",
-        upc_ean: "",
-        catalog_number: "",
-        img_url: "./assets/img/albums/album_3.jpg",
-        published_state_id: 1,
-        genre_ids: [10, 17, 67, 69]
+        published_state: true,
+        genre_ids: [10, 17, 67, 69],
+        track_ids: [14, 15, 16],
+        featured_track: 14
+        follow_ids: [255, 277, 998],
       }
     },
     tracks: {
@@ -59,9 +43,9 @@
         name: "Echo Park",
         duration: "02:37",
         lyrics: "Well the sun set down in Echo Park...",
-        releaseDate: "",
-        bonusTrack: false,
-        featured: true
+        release_date: "",
+        bonus_track: false,
+        genre_ids: [10, 17, 67]
       },
       26: {
         id: 26,
@@ -70,9 +54,9 @@
         name: "Mountains",
         duration: "04:02",
         lyrics: "In mountains, I find the ancient piece of mind...",
-        releaseDate: "",
-        bonusTrack: false,
-        featured: false
+        release_date: "",
+        bonus_track: false,
+        genre_ids: [10, 17, 67]
       },
       27: {
         id: 27,
@@ -81,49 +65,56 @@
         name: "I Am",
         duration: "03:58",
         lyrics: "I am my hands...",
-        releaseDate: "",
-        bonusTrack: false,
-        featured: false
+        release_date: "",
+        bonus_track: false,
+        genre_ids: [10, 17, 67]
       },
     },
     genres: {
       1: {
         id: 1,
-        name: "rock"
+        name: "rock",
+        album_ids: [1]
       },
       10: {
         id: 10,
-        name: "alternative"
+        name: "alternative",
+        album_ids: [2, 3],
+        track_ids: [25, 26, 27]
       },
       17: {
         id: 17,
-        name: "indie folk rock"
+        name: "indie folk rock",
+        album_ids: [2, 3],
+        track_ids: [25, 26, 27]
       },
       67: {
         id: 67,
-        name: "brooklyn"
+        name: "brooklyn",
+        album_ids: [2, 3],
+        track_ids: [25, 26, 27]
       },
       69: {
         id: 69,
-        name: "emo"
+        name: "emo",
+        album_ids: [2, 3],
+        track_ids: [25, 26, 27]
       },
     }
     users: {
       1: {
         id: 1,
-        username: "jtdespinosa",
-        pro_account: true        
+        username: "jtdespinosa"        
       }
     }
   },
   ui: {
     loading: true/false,
-    sorting: // order tracks by track_order,
     featured: // featured track is loaded in the player by default
   },
   errors: {
     login: ["Incorrect username/password combination"]
   },
-  session: { currentUserId: 1 }
+  session: { current_user_id: 1, pro_account: true }
 }
 ```
