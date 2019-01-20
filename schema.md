@@ -40,6 +40,7 @@
 | `id`                 | integer   | not null, primary key           |
 | `name`               | string    | not null                        |
 | `album_id`           | integer   | not null, indexed, foreign key  |
+| `track_order`        | integer   | not null                        |
 | `duration`           | string    |                                 |
 | `lyrics`             | text      |                                 |
 | `releaseDate`        | datetime  |                                 |
