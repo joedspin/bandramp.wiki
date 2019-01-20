@@ -8,7 +8,7 @@
         id: 1,
         name: "Abbey Road",
         release_date: "1969-09-26"
-        artist_id: 1,
+        artist: 'The Beatles',
         description: "Abbey Road is the eleventh studio album by English rock band the Beatles, released on 26 September 1969 by Apple Records. The recording sessions for the album were the last in which all four Beatles participated.",
         upc_ean: "YEX.749",
         catalog_number: "PCS7088",
@@ -23,7 +23,7 @@
         id: 2,
         name: "Dark Matter",
         release_date: "2016-12-09"
-        artist_id: 5,
+        artist: 'Tree River',
         description: "Produced and mixed by Greg Dunn...",
         upc_ean: "",
         catalog_number: "",
