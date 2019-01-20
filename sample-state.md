@@ -104,7 +104,10 @@
     users: {
       1: {
         id: 1,
-        username: "jtdespinosa"        
+        username: "jtdespinosa",
+        album_ids: [2, 3],
+        track_ids: [25, 26, 27],
+        follow_ids: [567, 589, 998]        
       }
     }
   },
