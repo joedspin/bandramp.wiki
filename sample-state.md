@@ -106,7 +106,7 @@
   },
   ui: {
     loading: true/false,
-    featured: // featured track is loaded in the player by default
+    featuredTrack: 15
   },
   errors: {
     login: ["Incorrect username/password combination"]
