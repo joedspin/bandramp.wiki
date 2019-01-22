@@ -13,6 +13,7 @@
 | `updated_at`      | datetime  | not null                  |
 
 + index on `username, unique: true`
++ index on `email`
 + index on `session_token, unique: true`
 
 ## `albums`
