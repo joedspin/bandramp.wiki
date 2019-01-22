@@ -20,7 +20,7 @@
 |:---------------------|:---------:|:--------------------------------|
 | `id`                 | integer   | not null, primary key           |
 | `name`               | string    | not null                        |
-| `artist name`        | string    | not null, indexed               |
+| `artist_name`        | string    | not null, indexed               |
 | `release_date`       | datetime  | not null                        |
 | `description`        | text      |                                 |
 | `upc_ean`            | string    |                                 |
@@ -48,6 +48,12 @@
 
 + `album_id` references `albums`
 + index on `album_id`, `artist_id`, `license_id`
++ `track_order` is unqiue per `album_id`
++ when returning with an album, sort by `track_order`
+
+***
+
+### BONUS 
 
 ## `genres`
 | column name       | data type | details                        |
@@ -72,10 +78,6 @@
 + `genre_id` references `genres`
 + `assignment_id` references `albums` or `artists` or `tracks` as specified by `assignment_type`
 + index on `:genre_id, assignment_id`
-
-***
-
-### BONUS 
 
 ## `follows`
 | column name       | data type | details                        |
