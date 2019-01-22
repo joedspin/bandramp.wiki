@@ -25,14 +25,21 @@ The following routes, defined in `App`, will render components between `NavBar` 
   + `ProfileComponent`
   + `AlbumIndex`
     + `Album`
+  + `TrackIndex`
+    + `Track`
 + `/albums/new`
   + `AlbumForm`
-    + `/albums/:albumId`/tracks/`
+    + `/albums/:albumId/tracks/`
     + `TracksForm`
 + `/albums/:albumId`
   + `AlbumShow`
-    + `/albums/:albumId`/tracks/`
-    + `TracksShow`
+    + `/albums/:albumId/tracks/`
++ `/tracks/new`
+  + `TracksForm`
+    + `/tracks/:trackId`
++ `/tracks/:trackId`
+  + `TrackShow`
+    + `/tracks/:trackId`
 + `/albums/:albumId/edit`
   + `AlbumForm`
     + `/albums/:albumId`/tracks/`
