@@ -100,7 +100,8 @@
         username: "jtdespinosa",
         albumIds: [2, 3],
         trackIds: [25, 26, 27],
-        followIds: [567, 589, 998]        
+        followIds: [567, 589, 998],
+        proAccount: true,
       }
     }
   },
