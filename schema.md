@@ -26,7 +26,6 @@
 | `description`        | text      |                                 |
 | `upc_ean`            | string    |                                 |
 | `catalog_number`     | string    |                                 |
-| `img_url`            | string    |                                 |
 | `published`          | boolean   | not null, default false         |
 | `created_at`         | datetime  | not null                        |
 | `updated_at`         | datetime  | not null                        |
