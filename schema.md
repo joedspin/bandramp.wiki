@@ -27,8 +27,11 @@
 | `upc_ean`            | string    |                                 |
 | `catalog_number`     | string    |                                 |
 | `published`          | boolean   | not null, default false         |
+| `administrator_id`   | integer   | not null, indexed               |
 | `created_at`         | datetime  | not null                        |
 | `updated_at`         | datetime  | not null                        |
+
++ index on `administrator_id`
 
 ## `tracks`
 | column name          | data type | details                         |
