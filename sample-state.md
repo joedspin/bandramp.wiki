@@ -6,9 +6,9 @@
     albums: {
       1: {
         id: 1,
-        name: "Abbey Road",
+        title: "Abbey Road",
         releaseDate: "1969-09-26"
-        artist: 'The Beatles',
+        artistName: 'The Beatles',
         description: "Abbey Road is the eleventh studio album by English rock band the Beatles, released on 26 September 1969 by Apple Records. The recording sessions for the album were the last in which all four Beatles participated.",
         upcEan: "YEX.749",
         catalogNumber: "PCS7088",
@@ -20,9 +20,9 @@
       },
       2: {
         id: 2,
-        name: "Dark Matter",
+        title: "Dark Matter",
         releaseDate: "2016-12-09"
-        artist: 'Tree River',
+        artistName: 'Tree River',
         description: "Produced and mixed by Greg Dunn...",
         upcEan: "",
         catalogNumber: "",
@@ -38,7 +38,7 @@
       25: {
         id: 25,
         albumId: 3,
-        name: "Echo Park",
+        title: "Echo Park",
         duration: "02:37",
         lyrics: "Well the sun set down in Echo Park...",
         releaseDate: "",
@@ -47,7 +47,7 @@
       26: {
         id: 26,
         albumId: 3,
-        name: "Mountains",
+        title: "Mountains",
         duration: "04:02",
         lyrics: "In mountains, I find the ancient piece of mind...",
         releaseDate: "",
@@ -56,7 +56,7 @@
       27: {
         id: 27,
         albumId: 3,
-        name: "I Am",
+        title: "I Am",
         duration: "03:58",
         lyrics: "I am my hands...",
         releaseDate: "",
