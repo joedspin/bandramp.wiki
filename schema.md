@@ -20,7 +20,7 @@
 | column name          | data type | details                         |
 |:---------------------|:---------:|:--------------------------------|
 | `id`                 | integer   | not null, primary key           |
-| `name`               | string    | not null                        |
+| `title`              | string    | not null                        |
 | `artist_name`        | string    | not null, indexed               |
 | `release_date`       | datetime  | not null                        |
 | `description`        | text      |                                 |
@@ -36,7 +36,7 @@
 | column name          | data type | details                         |
 |:---------------------|:---------:|:--------------------------------|
 | `id`                 | integer   | not null, primary key           |
-| `name`               | string    | not null                        |
+| `title`              | string    | not null                        |
 | `album_id`           | integer   | not null, indexed, foreign key  |
 | `track_order`        | integer   | not null                        |
 | `duration`           | string    |                                 |
