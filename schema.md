@@ -30,8 +30,6 @@
 | `created_at`         | datetime  | not null                        |
 | `updated_at`         | datetime  | not null                        |
 
-+ `artist_id` references `artists`
-
 ## `tracks`
 | column name          | data type | details                         |
 |:---------------------|:---------:|:--------------------------------|
