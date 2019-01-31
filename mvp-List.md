@@ -14,8 +14,8 @@ bandramp, a bandcamp clone, is a music site that provides a platform for artists
 * Logged in pro users can upload album artwork
 * Logged in users can browse albums
 ### 4. Upload / Download Songs (01/30/2019 1 day)
-* Upload and save audio files
 * Add and edit track details
+* Upload and save audio files
 ### 5. Song Player (01/31/2019 2 days)
 * Embedded audio players
 * Player is styled to look like the embedded player on bandcamp
